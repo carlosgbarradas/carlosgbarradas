@@ -22,7 +22,7 @@ Python · SQL · C++ · pandas · NumPy · Databricks
 - Electronics and intelligent systems
 
 ### Beyond coding
-Football (QB) and track & field are an important part of my life. I bring that same commitment to teamwork and continuous improvement into my studies and projects.
+Football and track & field are an important part of my life. I bring that same commitment to teamwork and continuous improvement into my studies and projects.
 
 ### Connect with me
 [LinkedIn](https://www.linkedin.com/in/carlosgarciabarradas)
